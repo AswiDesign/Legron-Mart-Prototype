@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegRon-Home</title>
+    <link rel="website icon" type="png" href="./images/Legron_LOGO.png">
+    <link rel="stylesheet" href="./home.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-straight/css/uicons-solid-straight.css'>
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select onchange="location=this.value;">
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="stock.html">Stock</option>
+                    <option value="employees.html">Employees</option>
+                    <option value="report.html">Report</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup"><div class="user"><h3>A</h3></div><h3>User</h3></a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+                    
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+
+    <section id="page1" class="active">
+
+        <div class="page1">
+
+            <div class="cards">
+
+                <a href="./dashboard.html">
+                    <div class="card1">
+                        <img src="./images/dashboard.png" alt="">
+                        <h4>Dasboard</h4>
+                    </div>
+                </a>
+
+                <a href="./marketing.html">
+                    <div class="card2">
+                        <img src="./images/marketing.png" alt="">
+                        <h4>Marketing</h4>
+                    </div>
+                </a>
+
+                <a href="./stock.html">
+                    <div class="card3">
+                        <img src="./images/order.png" alt="">
+                        <h4>Stock</h4>
+                    </div>
+                </a>
+
+                <a href="./employees.html">
+                    <div class="card4">
+                        <img src="./images/employee.png" alt="">
+                        <h4>Employees</h4>
+                    </div>
+                </a>
+
+                <a href="./report.html">
+                    <div class="card4">
+                        <img src="./images/employee.png" alt="">
+                        <h4>Report</h4>
+                    </div>
+                </a>
+
+                
+            </div>
+        </div>
+        
+        <a class="chat" href=""><i class="fi fi-ss-comment"></i></a>
+        
+    </section>
+
+</body>
+
+</html>

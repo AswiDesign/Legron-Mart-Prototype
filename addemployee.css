@@ -1,0 +1,592 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: rgb(255, 255, 255);
+}
+
+/* =============== NAVBAR=============== */
+
+header {
+    background-color: rgba(18, 1, 86, 0.934);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.34);
+    position: relative;
+    z-index: 999999;
+}
+
+header nav {
+    position: relative;
+    z-index: 999999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    animation: show-navbar 1s forwards;
+    animation-delay: .2s;
+}
+
+@keyframes show-navbar {
+    100% {
+        visibility: visible;
+        opacity: 1;
+    }
+}
+
+header nav img {
+    height: 8vh;
+}
+
+header .left form {
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 160px;
+    gap: 1px;
+
+}
+
+header .left form select {
+    cursor: pointer;
+    padding: 20px 40px;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: rgb(249, 249, 249);
+    background-color: rgba(115, 33, 248, 0.282);
+}
+
+header .left form option {
+    cursor: pointer;
+    border: none;
+    color: rgb(255, 253, 253);
+    background-color: rgb(3, 3, 3);
+}
+
+header nav .right {
+    margin-right: 10px;
+}
+
+header nav .right a {
+    display: flex;
+    gap: 10px;
+    text-decoration: none;
+    transition: .2s ease-in-out;
+}
+
+header nav .right a:hover {
+    transform: scaleX(1.02);
+}
+
+header nav .right a h3 {
+    margin-top: 11%;
+    text-decoration: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+}
+
+
+header nav .right .user {
+    border: 2px solid white;
+    padding: 5px 10px;
+    font-size: 20px;
+    border-radius: 50%;
+
+}
+
+
+header nav .right #popup {
+    display: none;
+    position: absolute;
+
+}
+
+header nav .right #popup:target {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    inset: 0;
+    background: rgba(0, 3, 33, 0.919);
+    box-shadow: 2px 10px 20px rgb(22, 22, 141);
+    margin-left: 79.5%;
+    margin-top: 5%;
+    height: 470%;
+    width: 20%;
+    border-radius: 10%;
+    visibility: hidden;
+    opacity: 0;
+    animation: show-user .5s forwards;
+    animation-delay: .1s;
+}
+
+@keyframes show-user {
+    100% {
+        visibility: visible;
+        opacity: 1;
+    }
+}
+
+header nav .right #popup .popup .close {
+    color: white;
+    margin-left: 164%;
+    margin-top: 1%;
+    font-size: 24px;
+    transition: .2s ease-in-out;
+}
+
+header nav .right #popup .popup .close:hover {
+    color: red;
+    transform: scale(1.02);
+}
+
+header nav .right #popup .popup {
+    margin-top: 20%;
+}
+
+header nav .right #popup .popup .shape {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: rgb(144, 144, 144);
+}
+
+header nav .right #popup .popup .id {
+    color: white;
+    font-size: 23px;
+    font-weight: bolder;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+header nav .right #popup .popup .name {
+    color: white;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+header nav .right #popup .popup .des {
+    color: white;
+    font-size: 23px;
+}
+
+header nav .right #popup .popup a {
+    text-decoration: none;
+}
+
+header nav .right #popup .popup a.logut {
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 10px 15px;
+    width: 60px;
+    margin-left: 40px;
+    margin-top: 50px;
+    transition: .2s ease-in-out;
+}
+
+header nav .right #popup .popup a.logut:hover {
+    color: blue;
+    transform: scale(1.02);
+}
+
+/* =========================== PAGE 1 ====================== */
+
+#page1 {
+    background: linear-gradient(rgba(18, 1, 86, 0.934), black);
+    height: 91.6vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.page1 {
+    background-color: rgba(120, 120, 120, 0.403);
+    padding: 50px 90px 70px 50px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.34);
+    visibility: hidden;
+    opacity: 0;
+    width: 800px;
+    animation: show-form 1s forwards;
+    animation-delay: .4s;
+}
+
+@keyframes show-form {
+    100% {
+        visibility: visible;
+        opacity: 1;
+    }
+}
+
+.page1 img {
+    height: 110px;
+    margin-left: 34%;
+}
+
+.page1 form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    justify-content: center;
+    gap: 60px;
+    /* width: 100%; */
+    /* margin-right: 20px; */
+}
+
+.page1 form label {
+    color: white;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    font-size: 24px;
+}
+
+.page1 form input {
+    margin-bottom: 10px;
+    padding: 16px;
+    width: 110%;
+    color: white;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(153, 152, 152, 0.386);
+}
+
+.page1 form input.id {
+    margin-bottom: 20px;
+}
+
+.page1 form input.pass {
+    margin-bottom: 20px;
+}
+
+.page1 form label.date {
+    margin-top: 20px;
+}
+
+.page1 form input.date {
+    margin-top: 10px;
+}
+
+.page1 form input:placeholder-shown {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.page1 form button {
+    padding: 17px 10px;
+    margin-left: 137%;
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    font-size: 18px;
+    background-color: rgba(0, 0, 0, 0.274);
+    cursor: pointer;
+    transition: .2s ease-in-out;
+
+}
+
+.page1 form button:hover {
+    transform: scaleX(1.05);
+    background-color: rgba(0, 0, 0, 0.553);
+}
+
+
+
+
+
+/* ================= RESPONSIVE =========================*/
+
+@media screen and (max-width: 1000px) {
+    * {
+        margin: 0%;
+        padding: 0%;
+    }
+
+    /* =============== NAVBAR=============== */
+
+    header {
+        background-color: rgba(18, 1, 86, 0.934);
+        box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.34);
+        position: relative;
+        z-index: 999999;
+    }
+
+    header nav {
+        position: relative;
+        z-index: 999999;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        visibility: hidden;
+        opacity: 0;
+        animation: show-navbar 1s forwards;
+        animation-delay: .2s;
+    }
+
+    @keyframes show-navbar {
+        100% {
+            visibility: visible;
+            opacity: 1;
+        }
+    }
+
+    header nav img {
+        height: 8vh;
+    }
+
+    header .left form {
+        margin-left: 10px;
+        display: flex;
+        flex-direction: column;
+        width: 120px;
+        gap: 1px;
+
+    }
+
+    header .left form select {
+        cursor: pointer;
+        padding: 13px 20px;
+        border: none;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+        color: rgb(249, 249, 249);
+        background-color: rgba(115, 33, 248, 0.282);
+    }
+
+    header .left form option {
+        cursor: pointer;
+        border: none;
+        color: rgb(255, 253, 253);
+        background-color: rgb(3, 3, 3);
+    }
+
+    header nav .right {
+        margin-right: 10px;
+    }
+
+    header nav .right a {
+        display: flex;
+        gap: 10px;
+        text-decoration: none;
+    }
+
+    header nav .right a h3 {
+        margin-top: 10%;
+        text-decoration: none;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    header nav .right .user {
+        border: 2px solid white;
+        padding: 5px 10px;
+        font-size: 20px;
+        border-radius: 50%;
+
+    }
+
+    header nav .right #popup {
+        display: none;
+        position: absolute;
+
+    }
+
+    header nav .right #popup:target {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        inset: 0;
+        background: rgba(0, 3, 33, 0.919);
+        backdrop-filter: blur(8px);
+        margin-left: 29.5%;
+        margin-top: 20%;
+        height: 470%;
+        width: 70%;
+        border-radius: 10%;
+        visibility: hidden;
+        opacity: 0;
+        animation: show-user .5s forwards;
+        animation-delay: .1s;
+    }
+
+    @keyframes show-user {
+        100% {
+            visibility: visible;
+            opacity: 1;
+        }
+    }
+
+    header nav .right #popup .popup .close {
+        color: white;
+        margin-left: 125%;
+        margin-top: 1%;
+        font-size: 24px;
+        transition: .2s ease-in-out;
+    }
+
+    header nav .right #popup .popup .close:hover {
+        color: red;
+        transform: scale(1.02);
+    }
+
+    header nav .right #popup .popup {
+        margin-top: 20%;
+    }
+
+    header nav .right #popup .popup .shape {
+        height: 120px;
+        width: 120px;
+        margin-left: 16%;
+        border-radius: 50%;
+        background-color: rgb(144, 144, 144);
+    }
+
+    header nav .right #popup .popup .id {
+        color: white;
+        font-size: 23px;
+        font-weight: bolder;
+        margin-top: 10px;
+        letter-spacing: 2px;
+    }
+
+    header nav .right #popup .popup .name {
+        color: white;
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+
+    header nav .right #popup .popup .des {
+        color: white;
+        font-size: 23px;
+    }
+
+    header nav .right #popup .popup a {
+        text-decoration: none;
+    }
+
+    header nav .right #popup .popup a.logut {
+        color: white;
+        border: 1px solid white;
+        border-radius: 10px;
+        font-size: 20px;
+        padding: 10px 15px;
+        width: 60px;
+        margin-left: 40px;
+        margin-top: 50px;
+        transition: .2s ease-in-out;
+    }
+
+    header nav .right #popup .popup a.logut:hover {
+        color: blue;
+        transform: scale(1.02);
+    }
+
+    /* =========================== PAGE 1 ====================== */
+
+    #page1 {
+        background: linear-gradient(rgba(18, 1, 86, 0.934), black);
+        min-height: 91.6vh;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .page1 {
+        background-color: rgba(120, 120, 120, 0.403);
+        padding: 50px 60px 100px 40px;
+        border-radius: 10px;
+        box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.34);
+        visibility: hidden;
+        opacity: 0;
+        width: 70%;
+        animation: show-form 1s forwards;
+        animation-delay: .4s;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    @keyframes show-form {
+        100% {
+            visibility: visible;
+            opacity: 1;
+        }
+    }
+
+    .page1 img {
+        height: 110px;
+        margin-left: 10%;
+    }
+
+    .page1 form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        /* width: 100%; */
+        margin-right: 20px;
+    }
+
+    .page1 form label {
+
+        color: white;
+        margin-bottom: 5px;
+        margin-left: 10px;
+        font-size: 17px;
+    }
+
+    .page1 form input {
+        margin-bottom: 10px;
+        padding: 14px;
+        width: 100%;
+        border: none;
+        color: white;
+        font-size: 15px;
+        font-family: 'Times New Roman', Times, serif;
+        border-radius: 10px;
+        background-color: rgba(153, 152, 152, 0.386);
+    }
+
+    .page1 form input.id {
+        margin-bottom: 20px;
+    }
+
+    .page1 form input.pass {
+        margin-bottom: 20px;
+    }
+
+    .page1 form input:placeholder-shown {
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+    }
+
+    .page1 form button {
+        padding: 17px 10px;
+        margin-left: 26px;
+        border: none;
+        border-radius: 20px;
+        font-family: 'Times New Roman', Times, serif;
+        color: white;
+        font-size: 15px;
+        background-color: rgba(0, 0, 0, 0.274);
+        cursor: pointer;
+        transition: .2s ease-in-out;
+    }
+
+    .page1 form button:hover {
+        transform: scaleX(1.05);
+        background-color: rgba(0, 0, 0, 0.553);
+    }
+}

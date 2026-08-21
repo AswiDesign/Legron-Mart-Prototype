@@ -1,0 +1,842 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: rgb(255, 255, 255);
+}
+
+/* =============== NAVBAR=============== */
+
+header {
+    background-color: rgba(18, 1, 86, 0.934);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.34);
+    position: relative;
+    z-index: 999999;
+}
+
+header nav {
+    position: relative;
+    z-index: 999999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    visibility: hidden;
+    opacity: 0;
+    animation: show-navbar 1s forwards;
+    animation-delay: .2s;
+}
+
+@keyframes show-navbar {
+    100% {
+        visibility: visible;
+        opacity: 1;
+    }
+}
+
+header nav img {
+    height: 8vh;
+}
+
+header .left form {
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 160px;
+    gap: 1px;
+
+}
+
+header .left form select {
+    cursor: pointer;
+    padding: 20px 40px;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: rgb(249, 249, 249);
+    background-color: rgba(115, 33, 248, 0.282);
+}
+
+header .left form option {
+    cursor: pointer;
+    border: none;
+    color: rgb(255, 253, 253);
+    background-color: rgb(3, 3, 3);
+}
+
+header nav .right {
+    margin-right: 10px;
+}
+
+header nav .right a {
+    display: flex;
+    gap: 10px;
+    text-decoration: none;
+    transition: .2s ease-in-out;
+}
+
+header nav .right a:hover {
+    transform: scaleX(1.02);
+}
+
+header nav .right a h3 {
+    margin-top: 11%;
+    text-decoration: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+}
+
+
+header nav .right .user {
+    border: 2px solid white;
+    padding: 5px 10px;
+    font-size: 20px;
+    border-radius: 50%;
+
+}
+
+
+header nav .right #popup {
+    display: none;
+    position: absolute;
+
+}
+
+header nav .right #popup:target {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    inset: 0;
+    background: rgba(0, 3, 33, 0.919);
+    box-shadow: 2px 10px 20px rgb(22, 22, 141);
+    margin-left: 79.5%;
+    margin-top: 5%;
+    height: 470%;
+    width: 20%;
+    border-radius: 10%;
+    visibility: hidden;
+    opacity: 0;
+    animation: show-user .5s forwards;
+    animation-delay: .1s;
+}
+
+@keyframes show-user {
+    100% {
+        visibility: visible;
+        opacity: 1;
+    }
+}
+
+header nav .right #popup .popup .close {
+    color: white;
+    margin-left: 164%;
+    margin-top: 1%;
+    font-size: 24px;
+    transition: .2s ease-in-out;
+}
+
+header nav .right #popup .popup .close:hover {
+    color: red;
+    transform: scale(1.02);
+}
+
+header nav .right #popup .popup {
+    margin-top: 20%;
+}
+
+header nav .right #popup .popup .shape {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: rgb(144, 144, 144);
+}
+
+header nav .right #popup .popup .id {
+    color: white;
+    font-size: 23px;
+    font-weight: bolder;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+header nav .right #popup .popup .name {
+    color: white;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+header nav .right #popup .popup .des {
+    color: white;
+    font-size: 23px;
+}
+
+header nav .right #popup .popup a {
+    text-decoration: none;
+}
+
+header nav .right #popup .popup a.logut {
+    color: white;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 10px 15px;
+    width: 60px;
+    margin-left: 40px;
+    margin-top: 50px;
+    transition: .2s ease-in-out;
+}
+
+header nav .right #popup .popup a.logut:hover {
+    color: blue;
+    transform: scale(1.02);
+}
+
+/* ==================== PAGE 1 =================== */
+
+#page1 {
+    background: linear-gradient(rgba(18, 1, 86, 0.934), black);
+    min-height: 91.6vh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.page1 {
+    margin-top: 10px;
+}
+
+.page1 .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.page1 .cards .card {
+    background-color: rgba(0, 0, 0, 0.279);
+    border-radius: 20px;
+    padding: 30px 100px 30px 30px;
+    color: white;
+    text-align: start;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+    visibility: hidden;
+    animation: show-home 1s forwards;
+    animation-delay: .3s;
+}
+
+@keyframes show-home {
+    100% {
+        visibility: visible;
+        opacity: 1;
+    }
+}
+
+.page1 .cards .card:hover {
+    background-color: rgba(0, 0, 0, 0.389);
+}
+
+
+
+.page1 .cards .card p {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.page1 .cards .card h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.page1 .cards .card .card-top {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 130px;
+}
+
+.page1 .cards .card .card-top i {
+    color: blue;
+    font-size: 35px;
+}
+
+/* GRAPH SECTION */
+
+.page1 .graphs {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    margin-left: 10px;
+    margin-right: 10px;
+    gap: 20px;
+}
+
+.page1 .graph-card {
+    color: white;
+    height: 65vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.279), rgba(154, 153, 153, 0.279));
+    /* background-color: rgba(0, 0, 0, 0.279); */
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.page1 .graph-card h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* RATING */
+
+.page1 .graph-card .rating-box {
+    text-align: center;
+    padding: 15px;
+}
+
+.page1 .graph-card .rating-box .rating-number {
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.page1 .graph-card .rating-box .stars {
+    color: #f5b301;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.page1 .graph-card .rating-box p {
+    color: #ffffff;
+}
+
+/* RATING BARS */
+
+.page1 .graph-card .rating-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.page1 .graph-card .rating-row span {
+    width: 30px;
+}
+
+.page1 .graph-card .rating-row .rating-bar {
+    flex: 1;
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.page1 .graph-card .rating-row .rating-bar .rating-fill {
+    height: 100%;
+    background: #f5b301;
+}
+
+/* ======================== PAGE 2 ====================================== */
+
+#page2 {
+    background: linear-gradient(black, rgba(18, 1, 86, 0.934));
+    min-height: 91.6vh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+#page2 .graphs {
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    margin-left: 10px;
+    margin-right: 10px;
+    gap: 10px;
+}
+
+#page2 .graphs #graph-rate {
+    background-color: rgba(154, 153, 153, 0.279);
+    padding: 30px;
+    border-radius: 20px;
+    width: 95%;
+}
+
+#page2 .graphs #graph-rev {
+    background-color: rgba(154, 153, 153, 0.279);
+    padding: 30px;
+    border-radius: 20px;
+    width: 94%;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/* CAMPAIGNS */
+
+#page2 .campaigns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(154, 153, 153, 0.279);
+    margin-top: 25px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 40px 830px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+#page2 .campaigns h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+#page2 .campaigns table {
+    width: 370%;
+    border-collapse: collapse;
+}
+
+th {
+    font-size: 20px;
+    background: #000000;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+td {
+    color: rgb(255, 255, 255);
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.active {
+    color: rgb(4, 255, 4);
+    font-weight: bold;
+}
+
+.completed {
+    color: #b8b7b7;
+    font-weight: bold;
+}
+
+
+/* ============== RESPONSIVE ===================== */
+
+@media screen and (max-width: 1000px) {
+    * {
+        margin: 0%;
+        padding: 0%;
+    }
+
+    /* =============== NAVBAR=============== */
+
+    header {
+        background-color: rgba(18, 1, 86, 0.934);
+        box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.34);
+        position: relative;
+        z-index: 999999;
+    }
+
+    header nav {
+        position: relative;
+        z-index: 999999;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        visibility: hidden;
+        opacity: 0;
+        animation: show-navbar 1s forwards;
+        animation-delay: .2s;
+    }
+
+    @keyframes show-navbar {
+        100% {
+            visibility: visible;
+            opacity: 1;
+        }
+    }
+
+    header nav img {
+        height: 8vh;
+    }
+
+    header .left form {
+        margin-left: 10px;
+        display: flex;
+        flex-direction: column;
+        width: 120px;
+        gap: 1px;
+
+    }
+
+    header .left form select {
+        cursor: pointer;
+        padding: 13px 20px;
+        border: none;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+        color: rgb(249, 249, 249);
+        background-color: rgba(115, 33, 248, 0.282);
+    }
+
+    header .left form option {
+        cursor: pointer;
+        border: none;
+        color: rgb(255, 253, 253);
+        background-color: rgb(3, 3, 3);
+    }
+
+    header nav .right {
+        margin-right: 10px;
+    }
+
+    header nav .right a {
+        display: flex;
+        gap: 10px;
+        text-decoration: none;
+    }
+
+    header nav .right a h3 {
+        margin-top: 10%;
+        text-decoration: none;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    header nav .right .user {
+        border: 2px solid white;
+        padding: 5px 10px;
+        font-size: 20px;
+        border-radius: 50%;
+
+    }
+
+    header nav .right #popup {
+        display: none;
+        position: absolute;
+
+    }
+
+    header nav .right #popup:target {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        inset: 0;
+        background: rgba(0, 3, 33, 0.919);
+        box-shadow: 2px 10px 20px rgb(22, 22, 141);
+        margin-left: 29.5%;
+        margin-top: 20%;
+        height: 470%;
+        width: 70%;
+        border-radius: 10%;
+        visibility: hidden;
+        opacity: 0;
+        animation: show-user .5s forwards;
+        animation-delay: .1s;
+    }
+
+    @keyframes show-user {
+        100% {
+            visibility: visible;
+            opacity: 1;
+        }
+    }
+
+    header nav .right #popup .popup .close {
+        color: white;
+        margin-left: 125%;
+        margin-top: 1%;
+        font-size: 24px;
+        transition: .2s ease-in-out;
+    }
+
+    header nav .right #popup .popup .close:hover {
+        color: red;
+        transform: scale(1.02);
+    }
+
+    header nav .right #popup .popup {
+        margin-top: 20%;
+    }
+
+    header nav .right #popup .popup .shape {
+        height: 120px;
+        width: 120px;
+        margin-left: 16%;
+        border-radius: 50%;
+        background-color: rgb(144, 144, 144);
+    }
+
+    header nav .right #popup .popup .id {
+        color: white;
+        font-size: 23px;
+        font-weight: bolder;
+        margin-top: 10px;
+        letter-spacing: 2px;
+    }
+
+    header nav .right #popup .popup .name {
+        color: white;
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+
+    header nav .right #popup .popup .des {
+        color: white;
+        font-size: 23px;
+    }
+
+    header nav .right #popup .popup a {
+        text-decoration: none;
+    }
+
+    header nav .right #popup .popup a.logut {
+        color: white;
+        border: 1px solid white;
+        border-radius: 10px;
+        font-size: 20px;
+        padding: 10px 15px;
+        width: 60px;
+        margin-left: 40px;
+        margin-top: 50px;
+        transition: .2s ease-in-out;
+    }
+
+    header nav .right #popup .popup a.logut:hover {
+        color: blue;
+        transform: scale(1.02);
+    }
+
+    /* ================= PAGE 1 ====================*/
+
+    #page1 {
+        background: linear-gradient(rgba(18, 1, 86, 0.934), black);
+        min-height: 91.6vh;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .page1 .cards {
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 10px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .page1 .cards .card {
+        background-color: rgba(0, 0, 0, 0.279);
+        border-radius: 20px;
+        padding: 30px 100px 30px 30px;
+        color: white;
+        text-align: start;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+        visibility: hidden;
+        animation: show-home 1s forwards;
+        animation-delay: .3s;
+    }
+
+    @keyframes show-home {
+        100% {
+            visibility: visible;
+            opacity: 1;
+        }
+    }
+
+    .page1 .cards .card:hover {
+        background-color: rgba(0, 0, 0, 0.389);
+    }
+
+    .page1 .cards .card p {
+        font-size: 20px;
+        margin-bottom: 5px;
+    }
+
+    .page1 .cards .card h2 {
+        font-size: 30px;
+        margin-bottom: 5px;
+    }
+
+    .page1 .cards .card .card-top {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 30px;
+    }
+
+    .page1 .cards .card .card-top i {
+        color: blue;
+        font-size: 35px;
+    }
+
+    /* GRAPH SECTION */
+
+    .page1 .graphs {
+        margin-top: 25px;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 20px;
+    }
+
+    .page1 .graph-card {
+        color: white;
+        height: 45vh;
+        background: linear-gradient(rgba(0, 0, 0, 0.279), rgba(154, 153, 153, 0.279));
+        padding: 20px;
+        border-radius: 14px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .page1 .graph-card h2 {
+        color: white;
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+
+    /* RATING */
+
+    .page1 .graph-card .rating-box {
+        text-align: center;
+        padding: 15px;
+    }
+
+    .page1 .graph-card .rating-box .rating-number {
+        color: white;
+        font-size: 42px;
+        font-weight: bold;
+    }
+
+    .page1 .graph-card .rating-box .stars {
+        color: #f5b301;
+        font-size: 25px;
+        margin: 10px 0;
+    }
+
+    .page1 .graph-card .rating-box p {
+        color: #ffffff;
+    }
+
+    /* RATING BARS */
+
+    .page1 .graph-card .rating-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 12px 0;
+    }
+
+    .page1 .graph-card .rating-row span {
+        width: 30px;
+    }
+
+    .page1 .graph-card .rating-row .rating-bar {
+        flex: 1;
+        height: 8px;
+        background: #e5e7eb;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .page1 .graph-card .rating-row .rating-bar .rating-fill {
+        height: 100%;
+        background: #f5b301;
+    }
+
+    /* ======================== PAGE 2 ========================== */
+
+    #page2 {
+        background: linear-gradient(black, rgba(18, 1, 86, 0.934));
+        min-height: 91.6vh;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #page2 .graphs {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-left: 10px;
+        margin-right: 10px;
+        gap: 10px;
+    }
+
+    #page2 .graphs #graph-rate {
+        background-color: rgba(154, 153, 153, 0.279);
+        padding: 30px;
+        border-radius: 20px;
+        width: 39vh;
+    }
+
+    #page2 .graphs #graph-rev {
+        background-color: rgba(154, 153, 153, 0.279);
+        padding: 30px;
+        border-radius: 20px;
+        width: 39vh;
+    }
+
+    /* CAMPAIGNS */
+
+    #page2 .campaigns {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: rgba(154, 153, 153, 0.279);
+        margin-top: 25px;
+        padding: 40px 3px;
+        border-radius: 14px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    #page2 .campaigns h2 {
+        margin-bottom: 15px;
+    }
+
+    #page2 .campaigns table {
+        width: 1%;
+        border-collapse: collapse;
+    }
+
+    th {
+        font-size: 12px;
+        background: #000000;
+        color: white;
+        padding: 14px;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+
+    td {
+        font-size: 12px;
+        color: rgb(255, 255, 255);
+        padding: 14px;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+
+    .active {
+        color: rgb(4, 255, 4);
+        font-weight: bold;
+    }
+
+    .completed {
+        color: #b8b7b7;
+        font-weight: bold;
+    }
+
+
+}

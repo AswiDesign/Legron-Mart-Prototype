@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegRon-Marketing</title>
+    <link rel="website icon" type="png" href="./images/Legron_LOGO.png">
+    <link rel="stylesheet" href="./marketing.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select id="pageSelect" onchange="location=this.value;">
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="stock.html">Stock</option>
+                    <option value="employees.html">Employees</option>
+                    <option value="report.html">Report</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup"><div class="user"><h3>A</h3></div><h3>User</h3></a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+                    
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+
+    <section id="page1" class="active">
+
+        <div class="page1">
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <div class="card-top">
+                        <div>
+                            <p>Active Campaigns</p>
+                            <h2>12</h2>
+                        </div>
+
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+
+                    <div class="growth">
+                        ↑ 15% from last month
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <div class="card-top">
+                        <div>
+                            <p>Total Reach</p>
+                            <h2>25.4K</h2>
+                        </div>
+
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+
+                    <div class="growth">
+                        ↑ 22% from last month
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+                        <div>
+                            <p>Total Clicks</p>
+                            <h2>8,420</h2>
+                        </div>
+
+                        <i class="fa-solid fa-mouse-pointer"></i>
+                    </div>
+
+                    <div class="growth">
+                        ↑ 12% from last month
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+                        <div>
+                            <p>Conversion Rate</p>
+                            <h2>8.5%</h2>
+                        </div>
+
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <div class="growth">
+                        ↑ 4.2% from last month
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+                        <div>
+                            <p>Marketing Revenue</p>
+                            <h2>₹1.25L</h2>
+                        </div>
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+
+                    <div class="growth">
+                        ↑ 18% from last month
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- GRAPHS -->
+
+            <div class="graphs">
+
+                <!-- CAMPAIGN PERFORMANCE -->
+
+                <div class="graph-card">
+
+                    <h2>Campaign Performance</h2>
+
+                    <canvas id="campaignChart"></canvas>
+
+                </div>
+
+
+                <!-- CUSTOMER RATING -->
+
+                <div class="graph-card">
+
+                    <h2>Customer Rating</h2>
+
+                    <div class="rating-box">
+
+                        <div class="rating-number">
+                            4.6
+                        </div>
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p>Based on 1,250 reviews</p>
+
+                    </div>
+
+
+                    <div class="rating-row">
+                        <span>5★</span>
+
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 75%;"></div>
+                        </div>
+
+                        <span>75%</span>
+                    </div>
+
+
+                    <div class="rating-row">
+                        <span>4★</span>
+
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 15%;"></div>
+                        </div>
+
+                        <span>15%</span>
+                    </div>
+
+
+                    <div class="rating-row">
+                        <span>3★</span>
+
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 6%;"></div>
+                        </div>
+
+                        <span>6%</span>
+                    </div>
+
+
+                    <div class="rating-row">
+                        <span>2★</span>
+
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 3%;"></div>
+                        </div>
+
+                        <span>3%</span>
+                    </div>
+
+
+                    <div class="rating-row">
+                        <span>1★</span>
+
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 1%;"></div>
+                        </div>
+
+                        <span>1%</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <script>
+
+            // Campaign Performance Chart
+
+            new Chart(document.getElementById("campaignChart"), {
+
+                type: "line",
+
+                data: {
+
+                    labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+
+                    datasets: [
+
+                        {
+                            label: "Reach",
+                            data: [5000, 8000, 12000, 15000, 19000, 25400],
+                            borderWidth: 3,
+                            tension: 0.4
+                        },
+
+                        {
+                            label: "Clicks",
+                            data: [1200, 1800, 2500, 3500, 5200, 8420],
+                            borderWidth: 3,
+                            tension: 0.4
+                        }
+
+                    ]
+
+                },
+
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+
+            });
+
+        </script>
+    </section>
+
+    <section id="page2">
+
+        <!-- CONVERSION GRAPH -->
+
+        <div class="graphs">
+
+            <div id="graph-rate" class="graph-card">
+
+                <h2>Conversion Rate</h2>
+
+                <canvas id="conversionChart"></canvas>
+
+            </div>
+
+
+            <div id="graph-rev" class="graph-card">
+
+                <h2>Marketing Revenue</h2>
+
+                <canvas id="revenueChart"></canvas>
+
+            </div>
+
+        </div>
+        <!-- CAMPAIGN TABLE -->
+
+        <div class="campaigns">
+
+            <h2>Top Marketing Campaigns</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Campaign</th>
+                        <th>Reach</th>
+                        <th>Clicks</th>
+                        <th>Conversions</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Summer Fan Sale</td>
+                        <td>12,500</td>
+                        <td>3,200</td>
+                        <td>420</td>
+                        <td class="active">Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>New Year Offer</td>
+                        <td>8,900</td>
+                        <td>2,100</td>
+                        <td>315</td>
+                        <td class="active">Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>Clearance Sale</td>
+                        <td>4,000</td>
+                        <td>1,120</td>
+                        <td>180</td>
+                        <td class="completed">Completed</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <script>
+
+            // Conversion Rate
+
+            new Chart(document.getElementById("conversionChart"), {
+
+                type: "bar",
+
+                data: {
+
+                    labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+
+                    datasets: [
+
+                        {
+                            label: "Conversion Rate (%)",
+                            data: [4.2, 5.1, 5.8, 6.5, 7.2, 8.5],
+                            borderWidth: 1
+                        }
+
+                    ]
+
+                },
+
+                options: {
+                    responsive: true
+                }
+
+            });
+
+            // Marketing Revenue Chart
+
+            new Chart(document.getElementById("revenueChart"), {
+
+                type: "line",
+
+                data: {
+
+                    labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+
+                    datasets: [
+
+                        {
+                            label: "Revenue",
+                            data: [45000, 62000, 78000, 90000, 110000, 125000],
+                            borderWidth: 3,
+                            tension: 0.4
+                        }
+
+                    ]
+
+                },
+
+                options: {
+                    responsive: true
+                }
+
+            });
+
+            const currentPage = window.location.pathname.split("/").pop();
+            const select = document.getElementById("pageSelect");
+
+            for (let option of select.options) {
+                if (option.value === currentPage) {
+                    option.selected = true;
+                    break;
+                }
+            }
+
+        </script>
+    </section>
+
+</body>
+
+</html>

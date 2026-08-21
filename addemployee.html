@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legron-Add Employee</title>
+
+    <link rel="stylesheet" href="./addemployee.css">
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select id="pageSelect" onchange="location=this.value;">
+                    <option value="employees.html">Employees</option>
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="stock.html">Stock</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup">
+                <div class="user">
+                    <h3>A</h3>
+                </div>
+                <h3>User</h3>
+            </a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+
+    <section id='page1' class="active">
+        <div class="page1">
+            <img src="./images/Legron.png" alt="">
+            <form action="./employees.html">
+
+                <div class="a">
+
+                    <div class="name">
+                        <label class="id" for="">Employee name</label>
+                        <input class="id" type="text" placeholder="Employee Name" required>
+                    </div>
+
+                    <div class="id">
+                        <label class="id" for="">Id</label>
+                        <input class="id" type="text" placeholder="Employee ID" required>
+                    </div>
+
+                </div>
+
+                <div class="b">
+
+                    <div class="dept">
+                        <label class="pass" for="">Department</label>
+                        <input class="pass" type="password" placeholder="Department" required>
+                    </div>
+
+                    <div class="role">
+                        <label class="role" for="">Role</label>
+                        <input class="role" type="text" placeholder="Role" required>
+                    </div>
+
+                </div>
+                
+                <div class="c">
+
+                    <div class="email">
+                        <label class="mail" for="">Email</label>
+                        <input class="Email" type="email" placeholder="Email" required>
+                    </div>
+
+                    <div class="date">
+                        <label class="date" for="">Joining Date</label>
+                        <input class="date" type="date" placeholder="Date" required>
+                    </div>
+
+                </div>
+
+                <button class="submit type= 'submit">Submit</button>
+
+            </form>
+        </div>
+
+        <script>
+
+            const currentPage = window.location.pathname.split("/").pop();
+            const select = document.getElementById("pageSelect");
+
+            for (let option of select.options) {
+                if (option.value === currentPage) {
+                    option.selected = true;
+                    break;
+                }
+            }
+
+        </script>
+
+    </section>
+
+</body>
+
+</html>

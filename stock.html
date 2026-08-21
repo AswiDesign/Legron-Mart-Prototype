@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegRon-Stock</title>
+    <link rel="website icon" type="png" href="./images/Legron_LOGO.png">
+    <link rel="stylesheet" href="./stock.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+    
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css'>
+
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select id="pageSelect" onchange="location=this.value;">
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="stock.html">Stock</option>
+                    <option value="employees.html">Employees</option>
+                    <option value="report.html">Report</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup">
+                <div class="user">
+                    <h3>A</h3>
+                </div>
+                <h3>User</h3>
+            </a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+
+    <section id="page1" class="active">
+
+        <div class="page1">
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Total Products</p>
+                            <h2>120</h2>
+                        </div>
+
+                        <i class="fa-solid fa-box"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Total Stock Units</p>
+                            <h2>2,450</h2>
+                        </div>
+
+                        <i class="fa-solid fa-cubes"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card warning">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Low Stock Items</p>
+                            <h2>8</h2>
+                        </div>
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card danger">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Out of Stock</p>
+                            <h2>3</h2>
+                        </div>
+
+                        <i class="fa-solid fa-circle-xmark"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card success">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Stock Value</p>
+                            <h2>₹8.5L</h2>
+                        </div>
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                    </div>
+
+                </div>
+
+                <a href="./addstock.html"><div class="card success">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Add Stock</p>
+                        </div>
+
+                        <i class="fi fi-br-plus"></i>
+
+                    </div>
+
+                </div></a>
+
+            </div>
+
+            <div class="graphs">
+
+                <div class="graph-card">
+
+                    <h2>Stock Level Overview</h2>
+
+                    <div class="chart-container">
+
+                        <canvas id="stockChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+                <div class="graph-card">
+
+                    <h2>Stock Status</h2>
+
+                    <div class="chart-container">
+
+                        <canvas id="statusChart"></canvas>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="inventory-section">
+
+                <div class="inventory-header">
+
+                    <h2>Current Inventory</h2>
+
+                    <input type="text" id="searchInput" class="search-box" placeholder="Search product...">
+
+                </div>
+
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Product</th>
+                            <th>SKU</th>
+                            <th>Category</th>
+                            <th>Quantity</th>
+                            <th>Minimum Stock</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="inventoryTable">
+
+                        <tr>
+                            <td>Ceiling Fan</td>
+                            <td>FAN001</td>
+                            <td>Ceiling Fan</td>
+                            <td>45</td>
+                            <td>10</td>
+                            <td>
+                                <span class="status in-stock">
+                                    In Stock
+                                </span>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>Table Fan</td>
+                            <td>FAN002</td>
+                            <td>Table Fan</td>
+                            <td>8</td>
+                            <td>10</td>
+                            <td>
+                                <span class="status low-stock">
+                                    Low Stock
+                                </span>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>Wall Fan</td>
+                            <td>FAN003</td>
+                            <td>Wall Fan</td>
+                            <td>0</td>
+                            <td>5</td>
+                            <td>
+                                <span class="status out-stock">
+                                    Out of Stock
+                                </span>
+                            </td>
+                        </tr>
+
+
+                        <tr>
+                            <td>Exhaust Fan</td>
+                            <td>FAN004</td>
+                            <td>Exhaust Fan</td>
+                            <td>32</td>
+                            <td>10</td>
+                            <td>
+                                <span class="status in-stock">
+                                    In Stock
+                                </span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+
+        <script>
+            // STOCK LEVEL CHART
+
+            new Chart(document.getElementById("stockChart"), {
+
+                type: "bar",
+
+                data: {
+
+                    labels: [
+                        "Ceiling Fan",
+                        "Table Fan",
+                        "Wall Fan",
+                        "Exhaust Fan",
+                        "Pedestal Fan"
+                    ],
+
+                    datasets: [
+
+                        {
+                            label: "Stock Quantity",
+
+                            data: [
+                                45,
+                                8,
+                                0,
+                                32,
+                                25
+                            ],
+
+                            borderWidth: 1
+
+                        }
+
+                    ]
+
+                },
+
+                options: {
+
+                    responsive: true,
+
+                    maintainAspectRatio: false
+
+                }
+
+            });
+
+            new Chart(document.getElementById("statusChart"), {
+
+                type: "doughnut",
+
+                data: {
+
+                    labels: [
+                        "In Stock",
+                        "Low Stock",
+                        "Out of Stock"
+                    ],
+
+                    datasets: [
+
+                        {
+                            data: [
+                                109,
+                                8,
+                                3
+                            ],
+
+                            borderWidth: 1
+
+                        }
+
+                    ]
+
+                },
+
+                options: {
+
+                    responsive: true,
+
+                    maintainAspectRatio: false
+
+                }
+
+            });
+
+            // SEARCH PRODUCT
+
+            document
+                .getElementById("searchInput")
+                .addEventListener("keyup", function () {
+
+                    let searchValue = this.value.toLowerCase();
+
+                    let rows = document.querySelectorAll(
+                        "#inventoryTable tr"
+                    );
+
+                    rows.forEach(function (row) {
+
+                        let productName =
+                            row.children[0].textContent.toLowerCase();
+
+                        if (productName.includes(searchValue)) {
+
+                            row.style.display = "";
+
+                        } else {
+
+                            row.style.display = "none";
+
+                        }
+
+                    });
+
+                });
+
+            const currentPage = window.location.pathname.split("/").pop();
+            const select = document.getElementById("pageSelect");
+
+            for (let option of select.options) {
+                if (option.value === currentPage) {
+                    option.selected = true;
+                    break;
+                }
+            }
+
+        </script>
+
+    </section>
+
+</body>
+
+</html>

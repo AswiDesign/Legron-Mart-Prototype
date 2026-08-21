@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegRon-Employees</title>
+    <link rel="website icon" type="png" href="./images/Legron_LOGO.png">
+    <link rel="stylesheet" href="./employees.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css'>
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select id="pageSelect" onchange="location=this.value;">
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="stock.html">Stock</option>
+                    <option value="employees.html">Employees</option>
+                    <option value="report.html">Report</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup">
+                <div class="user">
+                    <h3>A</h3>
+                </div>
+                <h3>User</h3>
+            </a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+    <section id="page1" class="active">
+
+        <div class="page1">
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Total Employees</p>
+                            <h2>45</h2>
+                        </div>
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Active Employees</p>
+                            <h2>40</h2>
+                        </div>
+
+                        <i class="fa-solid fa-user-check"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>On Leave</p>
+                            <h2>3</h2>
+                        </div>
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Departments</p>
+                            <h2>5</h2>
+                        </div>
+
+                        <i class="fa-solid fa-building"></i>
+
+                    </div>
+
+                </div>
+
+                <a href="./addemployee.html"><div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Add Employee</p>
+                        </div>
+
+                        <i class="fi fi-br-plus"></i>
+
+                    </div>
+
+                </div></a>
+
+            </div>
+
+            <div class="employee-section">
+
+                <div class="employee-header">
+
+                    <h2>Employee List</h2>
+
+                    <input type="text" id="searchInput" class="search-box" placeholder="Search employee...">
+
+                    <select id="statusFilter" class="filter-box">
+
+                        <option value="all">All Status</option>
+                        <option value="Active">Active</option>
+                        <option value="On Leave">On Leave</option>
+                        <option value="Inactive">Inactive</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Employee</th>
+                                <th>Employee ID</th>
+                                <th>Department</th>
+                                <th>Role</th>
+                                <th>Email</th>
+                                <th>Joining Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="employeeTable">
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="employee-info">
+
+                                        <div class="profile">
+                                            AS
+                                        </div>
+
+                                        <span>Aswin Sajeev</span>
+
+                                    </div>
+
+                                </td>
+
+                                <td>EMP001</td>
+
+                                <td>Assosiate</td>
+
+                                <td>Assosiate Manager</td>
+
+                                <td>aswin@example.com</td>
+
+                                <td>15 Jan 2026</td>
+
+                                <td>
+                                    <span class="status active-status">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td class="actions">
+
+                                    <button class="view-btn">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+
+                                    <button class="edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                    <button class="delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="employee-info">
+
+                                        <div class="profile">
+                                            RK
+                                        </div>
+
+                                        <span>Rahul Kumar</span>
+
+                                    </div>
+
+                                </td>
+
+                                <td>EMP002</td>
+
+                                <td>Sales</td>
+
+                                <td>Sales Executive</td>
+
+                                <td>rahul@example.com</td>
+
+                                <td>20 Feb 2026</td>
+
+                                <td>
+                                    <span class="status leave-status">
+                                        Leave
+                                    </span>
+                                </td>
+
+                                <td class="actions">
+
+                                    <button class="view-btn">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+
+                                    <button class="edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                    <button class="delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+
+                                    <div class="employee-info">
+
+                                        <div class="profile">
+                                            PM
+                                        </div>
+
+                                        <span>Priya Menon</span>
+
+                                    </div>
+
+                                </td>
+
+                                <td>EMP003</td>
+
+                                <td>Marketing</td>
+
+                                <td>Assosiate arketing Manager</td>
+
+                                <td>priya@example.com</td>
+
+                                <td>05 Mar 2026</td>
+
+                                <td>
+                                    <span class="status active-status">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td class="actions">
+
+                                    <button class="view-btn">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+
+                                    <button class="edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                    <button class="delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                    </button>
+
+                                </td>
+
+                            </tr>
+                            <tr>
+
+                                <td>
+
+                                    <div class="employee-info">
+
+                                        <div class="profile">
+                                            AS
+                                        </div>
+
+                                        <span>Aleesh S</span>
+
+                                    </div>
+
+                                </td>
+
+                                <td>EMP004</td>
+
+                                <td>Sales</td>
+
+                                <td>Sales Manager</td>
+
+                                <td>aleesh@example.com</td>
+
+                                <td>07 Mar 2026</td>
+
+                                <td>
+                                    <span class="status active-status">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td class="actions">
+
+                                    <button class="view-btn">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+
+                                    <button class="edit-btn">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                    <button class="delete-btn">
+                                        <i class="fa-solid fa-trash"></i>
+                                    </button>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <script>
+
+            const currentPage = window.location.pathname.split("/").pop();
+            const select = document.getElementById("pageSelect");
+
+            for (let option of select.options) {
+                if (option.value === currentPage) {
+                    option.selected = true;
+                    break;
+                }
+            }
+
+
+
+            const searchInput =
+                document.getElementById("searchInput");
+
+            const statusFilter =
+                document.getElementById("statusFilter");
+
+            const rows =
+                document.querySelectorAll("#employeeTable tr");
+
+
+            function filterEmployees() {
+
+                const searchValue =
+                    searchInput.value.toLowerCase();
+
+                const statusValue =
+                    statusFilter.value;
+
+
+                rows.forEach(function (row) {
+
+                    const employeeText =
+                        row.textContent.toLowerCase();
+
+                    const status =
+                        row.querySelector(".status").textContent.trim();
+
+
+                    const matchesSearch =
+                        employeeText.includes(searchValue);
+
+
+                    const matchesStatus =
+                        statusValue === "all" ||
+                        status === statusValue;
+
+
+                    if (matchesSearch && matchesStatus) {
+
+                        row.style.display = "";
+
+                    } else {
+
+                        row.style.display = "none";
+
+                    }
+
+                });
+
+            }
+
+
+            searchInput.addEventListener(
+                "keyup",
+                filterEmployees
+            );
+
+
+            statusFilter.addEventListener(
+                "change",
+                filterEmployees
+            );
+
+            
+        </script>
+
+    </section>
+</body>
+
+</html>

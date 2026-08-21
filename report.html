@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegRon-Report</title>
+    <link rel="website icon" type="png" href="./images/Legron_LOGO.png">
+    <link rel="stylesheet" href="./report.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select id="pageSelect" onchange="location=this.value;">
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="stock.html">Stock</option>
+                    <option value="employees.html">Employees</option>
+                    <option value="report.html">Report</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup">
+                <div class="user">
+                    <h3>A</h3>
+                </div>
+                <h3>User</h3>
+            </a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+    <section id="page1" class="active">
+
+        <div class="page1">
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Stock Value</p>
+                            <h2>₹8.5L</h2>
+                        </div>
+
+                        <i class="fa-solid fa-boxes-stacked blue"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Marketing revenue</p>
+                            <h2>₹1.25L</h2>
+                        </div>
+
+                        <i class="fa-solid fa-chart-line green"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card warning">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Total Employees</p>
+                            <h2>45</h2>
+                        </div>
+
+                        <i class="fa-solid fa-users purple"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="card danger">
+
+                    <div class="card-top">
+
+                        <div>
+                            <p>Active Campaigns</p>
+                            <h2>12</h2>
+                        </div>
+
+                        <i class="fa-solid fa-bullhorn orange"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="section-title1">
+
+                <h2>Marketing Report</h2>
+
+            </div>
+
+            <div class="report-grid">
+
+
+                <!-- MARKETING GRAPH -->
+
+                <div class="report-card">
+
+                    <h3>Marketing Performance</h3>
+
+                    <div class="chart-container">
+
+                        <canvas id="marketingChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MARKETING STATS -->
+
+                <div class="report-card">
+
+                    <h3>Marketing Summary</h3>
+
+
+                    <div class="marketing-stats">
+
+
+                        <div class="marketing-box">
+
+                            <p>Total Reach</p>
+
+                            <h2>25.4K</h2>
+
+                        </div>
+
+
+                        <div class="marketing-box">
+
+                            <p>Total Clicks</p>
+
+                            <h2>8,420</h2>
+
+                        </div>
+
+
+                        <div class="marketing-box">
+
+                            <p>Conversion</p>
+
+                            <h2>8.5%</h2>
+
+                        </div>
+
+
+                        <div class="marketing-box">
+
+                            <p>Revenue</p>
+
+                            <h2>₹1.25L</h2>
+
+                        </div>
+
+
+                        <div class="marketing-box">
+
+                            <p>Campaigns</p>
+
+                            <h2>12</h2>
+
+                        </div>
+
+
+                        <div class="marketing-box">
+
+                            <p>Rating</p>
+
+                            <h2>4.6 ⭐</h2>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ================= STOCK REPORT ================= -->
+
+            <div class="section-title2">
+
+                <h2>Stock Report</h2>
+
+            </div>
+
+            <div class="report-grid">
+
+
+                <!-- STOCK GRAPH -->
+
+                <div class="report-card">
+
+                    <h3>Stock Level Overview</h3>
+
+                    <div class="chart-container">
+
+                        <canvas id="stockChart"></canvas>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STOCK STATUS -->
+
+                <div class="report-card">
+
+                    <h3>Stock Status</h3>
+
+
+                    <div class="stock-list">
+
+
+                        <div class="stock-row">
+
+                            <span>Total Products</span>
+
+                            <strong>120</strong>
+
+                        </div>
+
+
+                        <div class="stock-row">
+
+                            <span>Total Units</span>
+
+                            <strong>2,450</strong>
+
+                        </div>
+
+
+                        <div class="stock-row">
+
+                            <span>In Stock</span>
+
+                            <span class="stock-status in-stock">
+                                109
+                            </span>
+
+                        </div>
+
+
+                        <div class="stock-row">
+
+                            <span>Low Stock</span>
+
+                            <span class="stock-status low-stock">
+                                8
+                            </span>
+
+                        </div>
+
+
+                        <div class="stock-row">
+
+                            <span>Out of Stock</span>
+
+                            <span class="stock-status out-stock">
+                                3
+                            </span>
+
+                        </div>
+
+
+                        <div class="stock-row">
+
+                            <span>Stock Value</span>
+
+                            <strong>₹8.5L</strong>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ================= EMPLOYEE REPORT ================= -->
+
+            <div class="section-title3">
+
+                <h2>Employee Report</h2>
+
+            </div>
+
+            <div class="report-card">
+
+
+                <div class="mini-grid">
+
+
+                    <div class="mini-card">
+
+                        <p>Total Employees</p>
+
+                        <h2>45</h2>
+
+                    </div>
+
+
+                    <div class="mini-card">
+
+                        <p>Active Employees</p>
+
+                        <h2>40</h2>
+
+                    </div>
+
+
+                    <div class="mini-card">
+
+                        <p>On Leave</p>
+
+                        <h2>3</h2>
+
+                    </div>
+
+
+                    <div class="mini-card">
+
+                        <p>Inactive</p>
+
+                        <h2>2</h2>
+
+                    </div>
+
+
+                </div>
+
+
+                <br>
+
+                <div class="section-title4">
+                    <h3>Employees by Department</h3>
+                </div>
+
+                <br>
+
+
+                <div class="employee-table-container">
+
+                    <table class="employee-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Department</th>
+
+                                <th>Employees</th>
+
+                                <th>Active</th>
+
+                                <th>On Leave</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <tr>
+
+                                <td>IT</td>
+
+                                <td>12</td>
+
+                                <td>11</td>
+
+                                <td>1</td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Marketing</td>
+
+                                <td>8</td>
+
+                                <td>7</td>
+
+                                <td>1</td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Sales</td>
+
+                                <td>10</td>
+
+                                <td>9</td>
+
+                                <td>1</td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Inventory</td>
+
+                                <td>9</td>
+
+                                <td>8</td>
+
+                                <td>1</td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>Administration</td>
+
+                                <td>6</td>
+
+                                <td>5</td>
+
+                                <td>1</td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <script>
+            /* PAGE DIRECTRY */
+
+            const currentPage = window.location.pathname.split("/").pop();
+            const select = document.getElementById("pageSelect");
+
+            for (let option of select.options) {
+                if (option.value === currentPage) {
+                    option.selected = true;
+                    break;
+                }
+            }
+
+
+            /* MARKETING CHART */
+
+            new Chart(
+                document.getElementById("marketingChart"),
+                {
+
+                    type: "line",
+
+                    data: {
+
+                        labels: [
+                            "Jan",
+                            "Feb",
+                            "Mar",
+                            "Apr",
+                            "May",
+                            "Jun"
+                        ],
+
+                        datasets: [
+
+                            {
+                                label: "Marketing Revenue",
+
+                                data: [
+                                    45000,
+                                    62000,
+                                    78000,
+                                    90000,
+                                    110000,
+                                    125000
+                                ],
+
+                                borderWidth: 3,
+
+                                tension: 0.4
+                            },
+
+                            {
+                                label: "Conversions",
+
+                                data: [
+                                    120,
+                                    180,
+                                    220,
+                                    280,
+                                    350,
+                                    420
+                                ],
+
+                                borderWidth: 3,
+
+                                tension: 0.4
+                            }
+
+                        ]
+
+                    },
+
+                    options: {
+
+                        responsive: true,
+
+                        maintainAspectRatio: false
+
+                    }
+
+                }
+            );
+
+
+
+            /* STOCK CHART */
+
+            new Chart(
+                document.getElementById("stockChart"),
+                {
+
+                    type: "bar",
+
+                    data: {
+
+                        labels: [
+                            "Ceiling Fan",
+                            "Table Fan",
+                            "Wall Fan",
+                            "Exhaust Fan",
+                            "Pedestal Fan"
+                        ],
+
+                        datasets: [
+
+                            {
+
+                                label: "Available Stock",
+
+                                data: [
+                                    45,
+                                    8,
+                                    0,
+                                    32,
+                                    25
+                                ],
+
+                                borderWidth: 1
+
+                            }
+
+                        ]
+
+                    },
+
+                    options: {
+
+                        responsive: true,
+
+                        maintainAspectRatio: false
+
+                    }
+
+                }
+            );
+
+
+
+            /* OVERALL PERFORMANCE */
+
+            new Chart(
+                document.getElementById("overallChart"),
+                {
+
+                    type: "bar",
+
+                    data: {
+
+                        labels: [
+                            "Marketing",
+                            "Stock",
+                            "Employees"
+                        ],
+
+                        datasets: [
+
+                            {
+
+                                label: "Performance",
+
+                                data: [
+                                    85,
+                                    75,
+                                    90
+                                ],
+
+                                borderWidth: 1
+
+                            }
+
+                        ]
+
+                    },
+
+                    options: {
+
+                        responsive: true,
+
+                        maintainAspectRatio: false,
+
+                        scales: {
+
+                            y: {
+
+                                beginAtZero: true,
+
+                                max: 100
+
+                            }
+
+                        }
+
+                    }
+
+                }
+            );
+
+
+        </script>
+
+    </section>
+    
+</body>
+
+</html>

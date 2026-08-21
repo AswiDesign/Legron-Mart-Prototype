@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegRon-Dashboard</title>
+    <link rel="website icon" type="png" href="./images/Legron_LOGO.png">
+    <link rel="stylesheet" href="./dashboard.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select id="pageSelect" onchange="location=this.value;">
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="stock.html">Stock</option>
+                    <option value="employees.html">Employees</option>
+                    <option value="report.html">Report</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup">
+                <div class="user">
+                    <h3>A</h3>
+                </div>
+                <h3>User</h3>
+            </a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+
+    <section id="page1" class="active">
+
+        <div class="page1">
+
+            <div class="cards">
+
+                <div class="card">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <h2>250</h2>
+                    <p>Total Sales</p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-box"></i>
+                    <h2>120</h2>
+                    <p>Total Orders</p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                    <h2>₹4,25,000</h2>
+                    <p>Total Revenue</p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-users"></i>
+                    <h2>95</h2>
+                    <p>Total Customers</p>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <h2 class="low-stock">8 Items</h2>
+                    <p>Low Stock Alert</p>
+                </div>
+
+            </div>
+
+            <div class="page2">
+                <div class="left">
+
+                    <div class="graph">
+
+                        <h2>Sales Graph</h2>
+
+                        <canvas id="salesChart"></canvas>
+
+                    </div>
+
+                    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+                    <script>
+
+                        const ctx = document.getElementById('salesChart');
+
+                        new Chart(ctx, {
+
+                            type: 'line',
+
+                            data: {
+                                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+
+                                datasets: [{
+
+                                    label: 'Sales',
+
+                                    data: [12000, 18000, 15000, 22000, 27000, 35000],
+
+                                    borderColor: 'blue',
+
+                                    backgroundColor: 'rgba(13,110,253,0.2)',
+
+                                    fill: true,
+
+                                    tension: .4
+
+                                }]
+                            },
+
+                            options: {
+                                responsive: true
+                            }
+
+                        });
+
+                        const currentPage = window.location.pathname.split("/").pop();
+                        const select = document.getElementById("pageSelect");
+
+                        for (let option of select.options) {
+                            if (option.value === currentPage) {
+                                option.selected = true;
+                                break;
+                            }
+                        }
+
+
+                    </script>
+                </div>
+                <div class="right">
+
+                    <div class="orders">
+
+                        <h2>Recent Orders</h2>
+
+                        <table>
+
+                            <tr>
+                                <th>Order</th>
+                                <th>Status</th>
+                            </tr>
+
+                            <tr>
+                                <td>#1001</td>
+                                <td>Delivered</td>
+                            </tr>
+
+                            <tr>
+                                <td>#1002</td>
+                                <td>Pending</td>
+                            </tr>
+
+                            <tr>
+                                <td>#1003</td>
+                                <td>Shipped</td>
+                            </tr>
+
+                            <tr>
+                                <td>#1004</td>
+                                <td>Delivered</td>
+                            </tr>
+
+                            <tr>
+                                <td>#1005</td>
+                                <td>Cancelled</td>
+                            </tr>
+
+                        </table>
+
+                    </div>
+
+                </div>
+            </div>
+            
+    </section>
+
+</body>
+
+</html>
+
+<style>
+
+
+
+</style>

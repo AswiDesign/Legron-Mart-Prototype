@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legron-Add Stock</title>
+
+    <link rel="stylesheet" href="./addstock.css">
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-chubby/css/uicons-solid-chubby.css'>
+</head>
+
+<header>
+
+    <nav>
+
+        <div class="left">
+            <form action="dropdown">
+                <select id="pageSelect" onchange="location=this.value;">
+                    <option value="stock.html">Stock</option>
+                    <option value="home.html">Home</option>
+                    <option value="dashboard.html">Dashboard</option>
+                    <option value="marketing.html">Marketing</option>
+                    <option value="employees.html">Employees</option>
+                </select>
+            </form>
+        </div>
+
+        <div class="middle">
+            <a href=""><img src="./images/Legron.png" alt=""></a>
+        </div>
+
+        <div class="right">
+            <a id="open" href="#popup">
+                <div class="user">
+                    <h3>A</h3>
+                </div>
+                <h3>User</h3>
+            </a>
+            <div id="popup">
+                <div class="popup">
+                    <div class="shape"></div>
+                    <div class="id">MNGR520123</div>
+                    <div class="name">Aleesh S</div>
+                    <div class="des">Manager</div>
+                    <a class="logut" href="./index.html">LogOut</a>
+
+                    <a class="close" href="#"><i class="fi fi-sc-cross"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+<body>
+
+    <section id='page1' class="active">
+        <div class="page1">
+            <img src="./images/Legron.png" alt="">
+            <form action="./stock.html">
+
+                <div class="a">
+
+                    <div class="name">
+                        <label class="id" for="">Product</label>
+                        <input class="id" type="text" placeholder="Name" required>
+                    </div>
+
+                    <div class="code">
+                        <label class="id" for="">Code</label>
+                        <input class="id" type="text" placeholder="Product Code" required>
+                    </div>
+
+                </div>
+
+                <div class="b">
+
+                    <div class="dept">
+                        <label class="qua" for="">Quantity</label>
+                        <input class="qua" type="text" placeholder="No: Quantity" required>
+                    </div>
+
+                    <div class="role">
+                        <label class="date" for="">Date</label>
+                        <input class="date" type="date" placeholder="Date" required>
+                    </div>
+
+                </div>
+
+                <button class="submit type= 'submit">Submit</button>
+
+            </form>
+        </div>
+
+    </section>
+
+</body>
+</html>
